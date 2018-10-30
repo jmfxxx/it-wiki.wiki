@@ -1,7 +1,7 @@
 # Markdown 編輯器常用指令介紹
 ***
 快速連結  
-[H1~H6使用方式](https://github.com/jmfxxx/it-wiki/wiki/Markdown%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%BD%BF%E7%94%A8%E6%93%8D%E4%BD%9C/_edit#%E6%A8%99%E7%B1%A4h1-h6)  
+[H1~H6使用方式](https://github.com/jmfxxx/it-wiki/wiki/Markdown%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%BD%BF%E7%94%A8%E6%93%8D%E4%BD%9C#%E6%A8%99%E7%B1%A4h1-h6)  
 
 [粗體使用方法](https://github.com/jmfxxx/it-wiki/wiki/Markdown%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%BD%BF%E7%94%A8%E6%93%8D%E4%BD%9C#%E4%BD%BF%E7%94%A8%E7%B2%97%E9%AB%94%E4%BD%BF%E7%94%A82%E5%80%8B%E5%89%8D%E5%BE%8C%E5%8C%85)  
 
