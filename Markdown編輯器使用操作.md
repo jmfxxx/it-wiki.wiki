@@ -2,8 +2,8 @@
 ***
 快速連結  
 [H1~H6使用方式](#標籤H1-H6)  
-[粗體使用方法](#使用粗體(使用2個**前後包))  
-[水平線使用方法](https://github.com/jmfxxx/it-wiki/wiki/Markdown%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%BD%BF%E7%94%A8%E6%93%8D%E4%BD%9C#%E6%B0%B4%E5%B9%B3%E7%B7%9A)  
+[粗體使用方法](#使用粗體)  
+[水平線使用方法](#水平線)  
 
 [斜體使用方法](https://github.com/jmfxxx/it-wiki/wiki/Markdown%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%BD%BF%E7%94%A8%E6%93%8D%E4%BD%9C#%E4%BD%BF%E7%94%A8%E6%96%9C%E9%AB%94%E5%89%8D%E5%BE%8C%E7%94%A8%E5%BA%95%E7%B7%9A-_-%E5%89%8D%E5%BE%8C%E5%8C%85-_)  
 
