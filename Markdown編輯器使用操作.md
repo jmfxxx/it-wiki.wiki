@@ -1,6 +1,18 @@
 # Markdown 編輯器常用指令介紹
 ***
+快速連結[H1~H6使用方式](http://123.com.tw)
+H1~H6使用方法
+粗體使用方法
+水平線使用方法
+斜體使用方法
+如何換行(三種)
+如何加入程式碼 (支援種類)
+如何加入區塊(小區塊、大區塊、階層）
+超連結使用方式
+圖片使用方式
 
+
+---
 * ## 標籤H1-H6(#) 
 >**使用#來表示**
 # 我是H1 
@@ -63,13 +75,53 @@ alert(s);
 var s = "JavaScript 語法高亮";
 alert(s);
 ```  
+### markdown支援程式參考   
+[Markdown程式語言支援參考網址](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)  
+https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown  
   
-* ##加入區塊
-小區塊用1個反引號(`)
-大區塊用3個反引號(```)
-多行區塊用大於符號(>)
-階層式區塊用兩個大於符號(>>)
+* ## 加入區塊
+>小區塊用1個反引號(`)  
+```javascript
+使用方式
+'這是一個測試
+```
+---
+執行結果:
+`這是一個測試  
+---
+>大區塊用3個反引號(```)  
+ 
+```javascript
+使用方式:
+```這是一個大區塊
+```  
 
+執行結果:  
+```這是一個大區塊 ```  
+---  
+
+>多行區塊用大於符號(>)  
+ 
+```javascript
+使用方式:
+>這是一個階層表示方式
+```  
+
+執行結果：
+>這是一個表示階層方式  
+---
+>階層式區塊用兩個大於符號(>>)  
+```javascript
+>第一階層
+>>第二階層
+>>>第三階層
+```  
+執行結果：    
+>第一階層
+>>第二階層
+>>>第三階層  
+
+---  
 * ## 超連結使用方式
 >連外部超連結：
 ```javascript
@@ -119,11 +171,13 @@ I get 10 times more traffic from [Google] [1] than from
 
 ```javascript
 使用方式:
-![GITHUB](http://fakeimg.pl/440x320/282828/EAE0D0/ "git圖示")
+![GITHUB](https://picsum.photos/300/200/?random=1 "git圖示")
 
 [GITHUB]表示如果圖無出現時的文字
 "git圖示" 表示 移到圖上時出現的說明
 ( ) 將檔案連結放於此處
-```
+https://picsum.photos/300/200/?random=1 是參考圖網站 可以變random後面數字
+```  
+
 結果
-![GITHUB](https://dl.dropboxusercontent.com/u/2226591/GIT/dojocat.jpg "git圖示")
+![GITHUB範例圖說明](https://picsum.photos/300/200/?random=1 "git圖示-範例")
